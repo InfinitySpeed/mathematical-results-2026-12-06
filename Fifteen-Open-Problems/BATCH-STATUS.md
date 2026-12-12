@@ -177,3 +177,7 @@ Four scoped assertions in this occurrence, not counted again in the later pass.
 - **#15:** [Fixed-trace second-moment envelope](batches/79-lehmer-fixed-trace.md). One new scoped theorem, with attainment at a specified class of real-coefficient integral-trace extremizers. On the same degree-12 bank, 41,963 to 31,402 transforms against the previous sharper elementary baseline; unchanged 256 terminal unclassified survivors. Exact corpus, grid, and equality checks are controls, not hypotheses. No stronger unrestricted Mahler bound or 500-per-topic completion.
 
 All six proof and replay files from these two occurrences read back byte-for-byte, and all three replays were executed from the returned bytes.
+
+### 16:45 UTC follow-through, 12 December
+
+- **#11:** [Two-row site-percolation alignment](batches/80-percolation-ladder-alignment.md). One scoped extremal theorem: keeping the larger site probability in the same row at every unequal column uniquely maximizes crossing, up to reversing the rows, for all interior probabilities and arbitrary inhomogeneous pairs. Exact public replay: 9,330 alignment comparisons, including 6,664 strict; 330 independent flood-fill controls. These are controls, not hypotheses. No change to the infinite-lattice threshold or to the 500-per-topic status.
