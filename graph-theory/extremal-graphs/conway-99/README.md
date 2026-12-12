@@ -3,7 +3,7 @@
 
 ## Outcome
 
-**Equality in the unconditional bound:** The [210,474-hexagon equality analysis](EQUALITY-1188.md) shows that every vertex must lie on a triangle in six grids, hence there must be at least 33 such triangles. The unconditional bound is not increased.
+**Equality in the unconditional bound:** The [210,474-hexagon equality analysis](EQUALITY-1188.md) shows that every vertex must lie on a triangle in six grids, and at least three vertices must lie on two such triangles, so there are at least 34 in total. The unconditional bound is not increased.
 
 **Latest result:** The [global grid-incidence filter](RED-FILTER.md) strengthens the conditioned bound at 120 grids to **211,254 induced hexagons** and **at most 10 triangular prisms outside grids**. Run `bash replay-red.sh` for this strengthening. The first, weaker certificate remains documented below.
 
