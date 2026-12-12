@@ -1,0 +1,51 @@
+seed,colour,stage,recolouring_floor,result
+1,1,Initial complement matching,60,Exact scoped lower bound
+1,1,Single forced complementary pair,75,Exact scoped lower bound
+1,1,Two forced complementary pairs,76,Exact scoped lower bound
+1,1,Three forced complementary pairs,76,Exact scoped lower bound
+1,2,Initial complement matching,42,Exact scoped lower bound
+1,2,Single forced complementary pair,53,Exact scoped lower bound
+1,2,Two forced complementary pairs,59,Exact scoped lower bound
+1,2,Three forced complementary pairs,61,Exact scoped lower bound
+1,3,Initial complement matching,28,Exact scoped lower bound
+1,3,Single forced complementary pair,39,Exact scoped lower bound
+1,3,Two forced complementary pairs,44,Exact scoped lower bound
+1,3,Three forced complementary pairs,48,Exact scoped lower bound
+1,4,Initial complement matching,33,Exact scoped lower bound
+1,4,Single forced complementary pair,41,Exact scoped lower bound
+1,4,Two forced complementary pairs,46,Exact scoped lower bound
+1,4,Three forced complementary pairs,49,Exact scoped lower bound
+1,5,Initial complement matching,31,Exact scoped lower bound
+1,5,Single forced complementary pair,39,Exact scoped lower bound
+1,5,Two forced complementary pairs,45,Exact scoped lower bound
+1,5,Three forced complementary pairs,48,Exact scoped lower bound
+1,6,Initial complement matching,61,Exact scoped lower bound
+1,6,Single forced complementary pair,76,Exact scoped lower bound
+1,6,Two forced complementary pairs,77,Exact scoped lower bound
+1,6,Three forced complementary pairs,78,Exact scoped lower bound
+2,1,Initial complement matching,57,Exact scoped lower bound
+2,1,Single forced complementary pair,75,Exact scoped lower bound
+2,1,Two forced complementary pairs,76,Exact scoped lower bound
+2,1,Three forced complementary pairs,77,Exact scoped lower bound
+2,2,Initial complement matching,42,Exact scoped lower bound
+2,2,Single forced complementary pair,57,Exact scoped lower bound
+2,2,Two forced complementary pairs,61,Exact scoped lower bound
+2,2,Three forced complementary pairs,64,Exact scoped lower bound
+2,3,Initial complement matching,30,Exact scoped lower bound
+2,3,Single forced complementary pair,41,Exact scoped lower bound
+2,3,Two forced complementary pairs,47,Exact scoped lower bound
+2,3,Three forced complementary pairs,51,Exact scoped lower bound
+2,4,Initial complement matching,34,Exact scoped lower bound
+2,4,Single forced complementary pair,43,Exact scoped lower bound
+2,4,Two forced complementary pairs,49,Exact scoped lower bound
+2,4,Three forced complementary pairs,53,Exact scoped lower bound
+2,5,Initial complement matching,32,Exact scoped lower bound
+2,5,Single forced complementary pair,41,Exact scoped lower bound
+2,5,Two forced complementary pairs,48,Exact scoped lower bound
+2,5,Three forced complementary pairs,50,Exact scoped lower bound
+2,6,Initial complement matching,53,Exact scoped lower bound
+2,6,Single forced complementary pair,68,Exact scoped lower bound
+2,6,Two forced complementary pairs,68,Exact scoped lower bound
+2,6,Three forced complementary pairs,69,Exact scoped lower bound
+all,all,Attain the reported minimum,NA,Not tested
+all,all,Existence at 539 without seed constraints,NA,Not tested
