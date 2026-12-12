@@ -185,3 +185,7 @@ All six proof and replay files from these two occurrences read back byte-for-byt
 ### 18:45 UTC follow-through, 12 December
 
 - **#11:** [Joint site/bond alignment and the three-column minimum](batches/81-percolation-site-bond-alignment.md). Two scoped assertions: joint alignment exactly maximizes two-row crossing with arbitrary independent site and horizontal bond probabilities and independent-of-these rung availability (including correlated rungs), and three-column minimization has an exact criterion with a counterexample to always alternating. Exact replay: 4,608 comparisons, 4,224 strict, 288 independent flood-fill controls, plus eight counterexample orientations. These are controls, not hypotheses. Baseline corrected to Seung v3, [0.5642, 0.6198], for infinite square-lattice site percolation; no threshold improvement or 500-per-topic completion.
+
+### 19:45 UTC follow-through, 12 December
+
+- **#11:** [Final-column swap formula and width-four obstruction](batches/82-percolation-final-column.md). Three scoped assertions: exact swap comparison for arbitrary preceding strips, a robust finite ordering criterion, and an exact 4-by-3 counterexample to common rank alignment and marginal reachability sorting. Independent layout optimum 0.935436679 versus 0.935302894 aligned, checked over 2,304 distinct layouts, two independent witness flood fills plus 42 separate controls. These are not hypothesis counts. No infinite threshold or 500-per-problem completion.
