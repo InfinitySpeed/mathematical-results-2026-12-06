@@ -3,6 +3,8 @@
 
 ## Outcome
 
+**Latest result:** The [global grid-incidence filter](RED-FILTER.md) strengthens the conditioned bound at 120 grids to **211,254 induced hexagons** and **at most 10 triangular prisms outside grids**. Run `bash replay-red.sh` for this strengthening. The first, weaker certificate remains documented below.
+
 Let G be a hypothetical strongly regular (99,14,1,2) graph, g its number of induced 3-by-3 rook grids, and n the number of unordered pairs of disjoint triangles with exactly two cross edges. **If g=120, then n≥1965**: at least **211251 induced hexagons**, and **at most 11 induced triangular prisms not contained in a grid**. The baseline inequalities give n≥1944 and at most 18 such prisms under the same hypothesis. We do **not** show g≤119 or improve the unconditional lower bound of 210474 induced hexagons.
 
 [Cinna Davis's grid proof](https://github.com/1337isnot1337/conway-99/blob/main/research/grids-and-triangles/grid_intersections.md) proves g≤120, at most 15 grids through a root, and also the **unconditional** n≥1188. This corresponds to 210474 induced hexagons by [Reimbayev's count identity](https://arxiv.org/abs/2409.10620), 209286+n. The exact local conventions and incidence-support reduction below are Davis's.
