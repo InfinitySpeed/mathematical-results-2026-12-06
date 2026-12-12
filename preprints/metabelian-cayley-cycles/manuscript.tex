@@ -1,0 +1,349 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs,tabularx,amssymb}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sharp power-of-two cycles in metabelian Cayley graphs},pdfauthor={InfinitySpeed}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Cay}{\operatorname{Cay}}
+\newcommand{\Z}{\mathbb Z}
+\title{Sharp power-of-two cycles in metabelian Cayley graphs}
+\author{InfinitySpeed}
+\date{12 December 2026. Preprint, version 1.}
+\keywords{Erd\H{o}s--Gy\'arf\'as conjecture, Cayley graphs, metabelian groups, voltage walks}
+\subjclass[2020]{05C38, 05C25, 20F16}
+\begin{document}
+\begin{abstract}
+Let \(G\) be a metabelian group and \(S\subseteq G\setminus\{1\}\) an inverse-closed set.
+We prove that \(\Cay(G,S)\) contains a simple cycle of length \(4,8,16\), or \(32\) if \(|S|\geq 3\),
+and of length \(4,8\), or \(16\) if \(|S|\geq4\). Both bounds are sharp, even on infinite families of
+finite connected graphs of valences three and four, respectively. The proof reduces arbitrary
+abelian quotients to two elementary lifting constructions and a fixed list of marked quotient cases.
+Some of the latter use exact integer-lattice certificates, independent of the order of the kernel.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+The Erd\H{o}s--Gy\'arf\'as conjecture asks whether every finite simple graph of minimum degree at least
+three has a cycle of length a power of two. Work of Burkhart~\cite{Burkhart} establishes existence
+for Cayley graphs of odd order and for finite nilpotent groups, using a figure-eight construction
+and a lift through normal \(2\)-subgroups. The two classes in that paper do not exhaust the
+metabelian groups. Other related families are treated in~\cite{Ghasemi,Davis}. For unrestricted
+graphs, see Ducoffe and Dumitru~\cite{DD} for structural restrictions and finite-order checks.
+
+Here the normal abelian subgroup is arbitrary, including its 2-primary part. The argument
+does not merely guarantee some dyadic length: it identifies sharp uniform bounds, with a threshold
+between valence three and valence four.
+
+\begin{theorem}\label{main}
+Let \(A\lhd G\) be abelian and suppose \(G/A\) is abelian. Let \(S\subset G\setminus\{1\}\)
+be inverse-closed. If \(|S|\geq3\), then \(\Cay(G,S)\) contains a simple cycle of length
+\[
+  4,\ 8,\ 16,\ \text{or }32 .
+\]
+If \(|S|\geq4\), one of \(4,8,16\) occurs. The constants \(32\) and \(16\) are best
+possible for the respective hypotheses, even among finite connected Cayley graphs.
+\end{theorem}
+
+A group is metabelian if and only if it has such an \(A\) (one may take its derived subgroup).
+The theorem does not require \(S\) to generate \(G\), nor does its existence argument require
+finiteness. Here and throughout, a cycle is simple; a closed walk of dyadic length is not sufficient.
+
+\section{Lifting tools and the marked inputs to the proof}
+
+We use right multiplication for walks and additive notation in \(A\) and in \(Q=G/A\).
+Left translation by an element of \(A\) preserves labeled edges and the quotient coordinate.
+We can restrict to a symmetric subset of the generators and work in the subgroup it generates,
+replacing \(A\) by its intersection with that subgroup.
+When distinct generators have the same nonidentity quotient image, we retain
+their distinct marks as parallel quotient edges. A pair of these edges may
+be used as a marked two-edge circuit. A generator projecting to the
+identity instead gives a loop.
+
+\begin{lemma}[Two disjoint quotient loops]\label{figure}
+Suppose two labeled simple cycles of the same length \(\ell\) in the marked quotient meet
+only at their base vertex. Then their labels lift to a simple cycle of length
+\(\ell,2\ell\), or \(4\ell\) in the Cayley graph.
+\end{lemma}
+
+\begin{proof}
+Base the two lifted paths at \(1\), with endpoints \(a,b\in A\). If either is zero,
+the corresponding lift is a cycle. If \(a=b\), join the first to the reverse of the second.
+If \(a=-b\), join the first to the translate by \(a\) of the second. Otherwise traverse
+the first, the translate of the second by \(a\), the reverse of the first translated by \(b\),
+and the reverse of the second. The corners \(0,a,a+b,b\) are distinct. At any other
+quotient coordinate, only the two copies of one path can occur, and their left translations
+differ by a nonzero element of \(A\). The two circuits use distinct incident marked edges at
+the base vertex, so the concatenation does not backtrack there. Thus the walk is simple.
+\end{proof}
+
+We will also use this last argument for two simple paths of length four whose internal
+quotient coordinates are disjoint, even if an individual path repeats one internal
+coordinate. In that case the proof must check that the translations do not identify
+repeated-coordinate vertices. We make that check below.
+
+The following marked statements are the finite list of inputs to the synthesis.
+The companion archive contains the full proofs and exact replays for each line; the numbers
+in the last column are identifiers for the source notes, not assumptions on \(G\).
+Quotient references may be taken in the subgroup generated by the indicated directions.
+Write \(x=pA\) and \(y=tA\).
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}p{0.51\linewidth}p{0.18\linewidth}X@{}}
+\toprule
+Marked quotient hypothesis & Dyadic bound & Source files \\
+\midrule
+All generator images have order at most two, and there are at least three directions counting inverses & 16 & 54, 54a \\
+Cyclic \(C_4\), degree at least three & 16 & 27 \\
+Cyclic \(C_5\), two directions with images of orders five and distinct up to sign & 16 & 51 \\
+Cyclic \(C_6\), images of orders six and three; or of orders three and two & 16 & 45; 50 \\
+Cyclic \(C_{2h}\), \(y=h x\), \(t^2=1\), \(|x|=2h\), \(h\geq2\) & 32 & 27, 50, 63, 55 \\
+Independent involution \(t\): \(|x|=m\geq3\), \(|y|=2\), \(y\notin\langle x\rangle\) & 32 & 50, 60, 55 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+For the cyclic half-turn line, files 27 and 50 cover \(h=2,3\), file 63 covers \(4,5,6\),
+and file 55 applies for \(h\geq7\). For independent involutions, file 50 covers \(m=3\),
+file 60 covers \(4,5,6\), and file 55 applies for \(m\geq7\) and for \(m=\infty\).
+The first line uses only marked elementary two-quotients of rank at most three after choosing
+a few directions. Section~\ref{audit} describes why the symbolic tables prove universal
+statements, not computations up to a size cutoff.
+
+\section{Two directions when one image is noninvolutive}
+
+Assume some \(p\in S\) has quotient image \(x\) of order greater than two (possibly infinite).
+Choose \(t\in S\setminus\{p,p^{-1}\}\) and put \(y=tA\).
+
+\paragraph{The zero image.}
+If \(y=0\), set \(a=t\) and \(b=ptp^{-1}\), both nonzero in \(A\).
+If \(b=\pm a\), then \(p t p^{-1}t^{\mp1}\) is a square.
+Otherwise the cycle has successive vertices
+\[
+  0,\ a,\ ap,\ (a+b)p,\ a+b,\ b,\ bp,\ p
+\]
+before returning to \(0\), with \(ap\) denoting left translation of \(p\) by \(a\).
+The four labels in each of the two quotient coordinates are distinct.
+
+\paragraph{Equal directions in the quotient.}
+If \(y=\pm x\), invert \(t\) if needed. The length-two paths with labels
+\(t p^{-1}\) and \(p^{-1}t\) have nonzero endpoints in \(A\) and internal quotient
+coordinates \(x\) and \(-x\), which are distinct. Joining as in Lemma~\ref{figure}
+gives length four or eight.
+
+\paragraph{Two noninvolutive quotient images.}
+Suppose that \(y\) has order greater than two and \(y\neq\pm x\).
+Let \(P=\{0,x,y,x+y\}\), the square from \(p,t\).
+The square and its translate by \(x+y\) meet only at \(x+y\), unless at least
+one of
+\[
+ 2x+y=0,\qquad x+2y=0,\qquad 2x+2y=0
+\]
+holds, by comparison of the four quotient vertices. Try also the square with \(-y\).
+If both tests fail, one relation in the displayed list and one with \(y\) negated hold.
+The nine pairings reduce as follows:
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+& \(2x-y=0\) & \(x-2y=0\) & \(2x-2y=0\) \\
+\midrule
+\(2x+y=0\) & impossible & \(C_5\) & \(C_6\) \\
+\(x+2y=0\) & \(C_5\) & impossible & \(C_6\) \\
+\(2x+2y=0\) & \(C_6\) & \(C_6\) & \(C_4\times C_2\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+For the two diagonal impossibilities, an image has order at most two.
+The \(C_5\) entries give one direction as twice the other up to sign.
+The \(C_6\) entries have a generating direction and its double up to sign:
+if the direction of potentially larger order had order three, the other would be equal up to sign.
+These cyclic cases use the marked bounds above.
+In the last entry \(2x=2y\ne0\), both images have order four, and
+\[
+ (0,x,2x,-x,0),\qquad (0,y,x+y,-y,0)
+\]
+are squares meeting only at \(0\); the latter uses two \(x\)-steps in succession.
+Whenever one of these constructions gives two squares, Lemma~\ref{figure} applies.
+Thus the bound in this whole paragraph is \(16\).
+
+\paragraph{Involutive image, noninvolutive lift.}
+Suppose that \(y\neq0\), \(2y=0\), and \(t^2\ne1\).
+If \(2x=y\), the selected quotient is cyclic of order four and has bound \(16\).
+Otherwise use the paths labeled
+\[
+       U=p t^2 p^{-1},\qquad V=p^{-1}t^2p .
+\]
+Their endpoints \(b,c\in A\) are nonzero. Their internal quotient lists, with repetition,
+are \((x,x+y,x)\) and \((-x,-x+y,-x)\), respectively; the two sets are disjoint
+because \(2x\ne0,y\). The two vertices above \(x\) in \(U\) differ by left translation
+by \(b\); the corresponding vertices above \(-x\) in \(V\) differ by \(c\).
+If \(b=\pm c\) a suitable join gives a length-eight cycle. Otherwise the commutator
+concatenation has four different base corners. The copies of \(U\) are translated by a
+difference \(c\notin\{0,b,-b\}\), so their repeated-coordinate vertices cannot coincide.
+For the copies of \(V\) use \(b\notin\{0,c,-c\}\).
+This gives a simple length-sixteen cycle.
+
+\paragraph{Involutive image and lift.}
+If \(y\ne0\), \(2y=0\), and \(t^2=1\), then either \(y\) is the half-turn of
+the even cyclic group \(\langle x\rangle\) or is independent of it.
+The two marked involution lines apply, giving bound \(32\).
+
+If there is no noninvolutive image in \(S\), the images generate an elementary abelian
+two-subgroup, covered by the first marked line. Otherwise the preceding paragraphs
+exhaust the choices of \(p,t\). This proves the first bound of Theorem~\ref{main}.
+
+\section{Why valence four lowers the bound}
+
+Everything above yields bound \(16\) except a noninvolutive direction in the quotient
+paired with an actual involution projecting to a nonzero involution. If \(|S|\geq4\) and
+every choice outside \(p^{\pm1}\) is of this remaining type, take distinct involutions
+\(t,u\) there, and write \(y=tA\), \(z=uA\).
+
+If \(y=z\), then \(tu\) is a nonidentity member of \(A\). When \(2x=y\), use the
+cyclic-four line with \(p,t\). Otherwise the proof with \(U,V\) above works verbatim with
+\(tu\) replacing \(t^2\): each word uses four edges, and the same two internal quotient
+lists and voltage offsets occur.
+
+Now let \(y\ne z\). If \(2x\) equals \(y\) or \(z\), use the corresponding cyclic-four
+case. Otherwise try the squares
+\[
+ (0,x,x+y,y,0),\qquad (0,-x,-x+z,z,0).
+\]
+Any common nonzero coordinate would force \(2x=y+z\), since \(y,z\) are distinct
+nonzero involutions and \(x\) has order greater than two. If this exceptional equality
+holds, \(x\) has order four and neither \(y\) nor \(z\) lies in \(\langle x\rangle\).
+Use instead
+\[
+ (0,x,2x,3x,0),\qquad (0,y,y+x,z,0).
+\]
+The step from \(y+x\) to \(z\) is \(x\). The squares meet only at their base vertex.
+In both cases Lemma~\ref{figure} gives a simple cycle of length \(4,8\), or \(16\).
+This proves the second bound.
+
+\section{Sharpness in two infinite families}
+
+\subsection{Valence four}
+
+Let \(A=\Z^5\) with basis \(e_0,\ldots,e_4\) and let \(T\) rotate its coordinates.
+In \(A\rtimes_T C_5\), use \(p=(0,1)\) and \(t=(e_0,2)\) and their inverses.
+The generators give the cyclic coordinate and \(e_0=t p^{-2}\), hence all of \(A\).
+A forward \(t\)-step from phase \(i\) adds \(e_i\); the inverse of that step
+subtracts the same basis vector. A closed word must therefore traverse each
+oriented \(t\)-arc as often forwards as backwards. The net \(t\)-exponent is zero.
+In a closed word of even length at most eight, the net \(p\)-exponent is even and
+divisible by five; by its size it is zero.
+
+We rule out cyclically reduced closed words of lengths four and eight.
+Pure words are excluded by the net-exponent conditions. In a mixed word, let \(r\) count
+the \(t\)-runs, with \(r\) intervening \(p\)-runs. One \(t\)-run cannot have exponent
+zero. For two runs, the word is a cyclic rotation of \(p^a t^b p^{-a}t^{-b}\).
+The set of \(|b|\) distinct \(t\)-arc indices (with \(1\leq|b|\leq3\))
+would need to be invariant under a nonzero shift \(a\) modulo five, which is impossible.
+With three runs the total length must be eight and the run lengths are \(2,1,1\)
+on each symbol. Rotate and reverse as needed to write
+\(t^2p^a t^{-1}p^b t^{-1}p^c\). The positive arc indices are \(\{0,2\}\);
+the negative indices are \(\{2+a,a+b\}\) modulo five. Equality would force
+\(a=-2\), \(b=c=1\), and then \(a+b=-1\ne2\pmod5\).
+With four runs, every run has length one. Adjacent \(t\)-runs of opposite sign cannot
+cancel each other's arc since they are separated by a single \(p\)-step.
+Each \(t_i\) must therefore cancel \(t_{i+2}\) (indices cyclic).
+Let \(\epsilon_i\in\{-1,1\}\) be the sign of \(t_i\) and \(\delta_i\in\{-1,1\}\)
+the sign of the next \(p\)-step. The phase from the end of \(t_i\) to the beginning
+of \(t_{i+2}\) changes by \(\delta_i+2\epsilon_{i+1}+\delta_{i+1}\), which must
+vanish modulo five and hence as an integer. It forces
+\(\delta_i=\delta_{i+1}=-\epsilon_{i+1}\) for all \(i\), contradicting that two
+\(t\)-steps have each sign.
+
+The word \texttt{0000200002130003} is a simple \(16\)-cycle, where the digits denote
+\(p,p^{-1},t,t^{-1}\), respectively; the enclosed replay checks all 16 vertices.
+The absence argument is analytic, and the companion DFS is an independent check.
+Each step changes a kernel coordinate by at most one. Reduction modulo any
+\(M\geq17\) preserves all equalities and inequalities between prefixes of words
+of length at most sixteen. It gives finite connected sharp examples of order \(5M^5\).
+File 51 also gives a sharp example on 310 vertices.
+
+\subsection{Valence three}
+
+Let \(A=\bigoplus_{i\in\Z}\Z e_i\), acted on by \(\Z\times C_2\) through the shift
+\(e_i\mapsto e_{i+1}\) and scalar inversion. In its semidirect product choose
+\(p=(0,1,0)\) and \(t=(e_0,0,1)\), and take the subgroup they generate.
+Thus \(t^2=1\) and the symmetric generating set has size three.
+A word records an integer level and a parity; successive \(t\)-steps at level \(i\)
+add \(e_i,-e_i,e_i,\ldots\), with the alternating sign tracked globally across all levels.
+
+In a simple closed mixed word of length \(L\in\{4,8,16\}\), the \(k\) occurrences
+of \(t\) have alternating signs, separated by nonempty monotone \(p\)-runs, even across
+the closing position. Thus \(k\) is even and \(2\le k\le L/2\). Each level must occur
+equally often at the even and odd \(t\)-positions, and adjacent positions have different
+levels. For \(k=2,4\), every opposite-parity position is adjacent, impossible.
+For \(k=6\), the only possible cancellation partner lies three positions away, so the
+levels have the form \(a,b,c,a,b,c\) with \(a,b,c\) distinct. Their horizontal length is
+\[
+ 2(|a-b|+|b-c|+|c-a|)=4(\max(a,b,c)-\min(a,b,c)),
+\]
+which cannot equal \(L-6\). For \(k=8\), necessarily \(L=16\) and each horizontal
+step has length one; the level parity alternates with the position index, so no level
+can occur at opposite parities. Pure words do not give any of the three lengths.
+
+A simple \(32\)-cycle is certified by taking a \(t\)-step at each successive level in
+\[
+             0,3,6,5,3,0,5,6 ,
+\]
+moving monotonically between consecutive listed levels and returning to level zero
+after the last step. The replay verifies closure and all distinct prefix states.
+Use circular lamp indices modulo \(m\) and coefficients modulo \(M\) to obtain the
+finite models, working again in the generated subgroup. For \(m,M\geq33\), all
+comparisons through length \(32\) are preserved: a level difference has absolute value
+at most \(32\), and lamp-coordinate differences do too. These finite connected graphs
+have unbounded order as \(m\) grows, since \(p\) has order \(m\).
+File 63 gives a second infinite family with cyclic quotient \(C_{12}\).
+
+\section{Scope and certificate audit}\label{audit}
+
+The reductions in Sections 2--4 are group-theoretic. In the marked cases checked by tables,
+a finite quotient is equipped with tree sections: recording the endpoint of every oriented
+edge relative to its section gives integer voltage coordinates, with the reverse orientation
+negating the voltage. Actual voltages are the image of a map from a free integer lattice
+into the abelian kernel. Relations from conjugation and from collisions are tracked
+in invariant integer sublattices. A candidate cycle must close in the current lattice and
+have distinct positions modulo its recorded base relations. If it is not simple in the actual
+group, at least one pair of positions with equal quotient coordinate collides, so their
+difference belongs to the actual relation kernel. Each table has a branch justified by
+such a difference. All possible collisions are checked; a terminal success uses a simple
+cycle or a simple quotient cycle with a certified dyadic voltage order. Where membership
+is checked by minors, the rank and gcd of maximal minors determine whether adjoining a given
+vector leaves the integer lattice unchanged. The real or rational span alone is not used.
+
+The companion archive includes the marked proofs, raw tables, executable replays, and
+an independent small quotient and sharpness audit. The tables handle arbitrary abelian
+kernels, including infinite ones. The finite coordinate scans accompanying the inductive
+case splits are only controls for those algebraic splits. The companion rooted searches also recover the sharpness checks. The absence proofs for the two main sharpness families are analytic, and the finite families follow by the explicit modulus stability argument. No inference about general graphs of order \(41\) is used.
+
+The theorem addresses a full group-theoretic class, not the unrestricted
+Erd\H{o}s--Gy\'arf\'as conjecture or the corresponding question for all Cayley graphs.
+The closest literature located and the provenance of the earlier special cases are
+included for comparison; independent review and a wider priority check remain necessary.
+This preprint is AI-assisted and is not a peer-reviewed publication.
+
+\begin{thebibliography}{10}
+\bibitem{Burkhart}
+M. C. Burkhart, \emph{Odd-ordered Cayley graphs satisfy Erd\H{o}s--Gy\'arf\'as},
+arXiv:2611.05060, 2026. \url{https://arxiv.org/abs/2611.05060}.
+\bibitem{DD}
+G. Ducoffe and B. Dumitru, \emph{Towards a more structured search for
+Erd\H{o}s--Gy\'arf\'as counter-examples}, arXiv:2609.28594, 2026.
+\url{https://arxiv.org/abs/2609.28594}.
+\bibitem{Ghasemi}
+M. Ghasemi and R. Varmazyar, \emph{On the Erd\H{o}s--Gy\'arf\'as conjecture for some Cayley graphs},
+Matemati\v{c}ki Vesnik. \url{https://euclid.matf.bg.ac.rs/index.php/vesnik/article/download/mv21104/pdf/259}.
+\bibitem{Davis}
+C. Davis, \emph{Abelian covers of a singly subdivided tetrahedron}, online proof.
+\url{https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/}.
+\bibitem{certificates}
+InfinitySpeed, prior marked quotient proofs with executable certificates, notes 27, 45, 50, 51,
+54, 55, 60, and 63, accompanying archive (repository snapshot \texttt{8fd818c}).
+\end{thebibliography}
+\end{document}

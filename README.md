@@ -2,6 +2,8 @@
 
 Computational proofs, constructions and benchmark improvements. Choose a folder by topic.
 
+[Preprints](preprints/) · Manuscripts, sources, and reproducibility archives.
+
 | Folder | Look here for |
 | :--- | :--- |
 | **Combinatorics** | Binary sequences · covering designs · codes · Ramsey numbers · Boolean complexity |
