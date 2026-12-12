@@ -44,3 +44,5 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 | 2026-12-12 15:30 | [Borsuk in four dimensions: anchored spherical partitions and critical joins](2026-12-12/1530-utc-borsuk-four-critical-joins/) | 5 | 13 tested, 37 untested | Four-part spherical anchor rule; every set of at most ten points needs at most five parts; unrestricted b(4) unchanged |
 | 2026-12-12 16:00 | [Erdős–Turán: context-free and automatic additive representations](2026-12-12/1600-utc-erdos-turan-automatic-bases/) | 5 | 16 tested, 34 untested | Any context-free finite-order basis has power-law two-sum maxima; sharp automatic refinements; unrestricted conjecture open |
 | 2026-12-12 18:30 | [Sixth Schur number: repair distances from 538](2026-12-12/1830-utc-sixth-schur/) | 4 | 48 tested, 2 untested | Exact local repair lower bounds 48 and 50; no global advance |
+
+- **2026-12-12 19:00 UTC — [Ramsey R(5,5), cyclic multiplicity](2026-12-12/1900-utc-ramsey-55-cyclic-multiplicity/).** Four stages, 11 scoped tests. Catalogue of the first three defect levels up to affine maps and colour exchange; unique Exoo optimum and gap to 172. No unrestricted bound change.
