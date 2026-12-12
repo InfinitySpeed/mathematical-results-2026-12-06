@@ -1,13 +1,15 @@
-# Conway's 99-graph: strengthening the 120-grid endpoint
-12 December 2026 · Private research dossier · Unrefereed
+# Conway’s 99-graph: at most 119 rook grids
+12 December 2026 · Research dossier · Unrefereed
 
 ## Outcome
 
+**Global bound: 119.** [The proof and exact certificate](BOUND-119.md) rule out 120 grids in any hypothetical strongly regular `(99,14,1,2)` graph. This supersedes the older conditional 120-grid refinements below. Run `bash replay-119.sh` (217 cases, 545 exact rational leaf certificates). The existence problem remains open.
+
 **Equality in the unconditional bound:** The [210,474-hexagon equality analysis](EQUALITY-1188.md) shows that every vertex must lie on a triangle in six grids, and at least three vertices must lie on two such triangles, so there are at least 34 in total. The unconditional bound is not increased.
 
-**Latest result:** [Saturated-grid transport and exact certificates](SATURATED-TRANSPORT.md) prove that at most nine grids can have all six of their lines in six grids apiece. At the 120-grid endpoint the new bounds are **at least 211,275 induced hexagons** and **at most three triangular prisms outside grids** (previously 10 in this dossier and 18 from the baseline inequalities). The global bounds of 120 grids and 210,474 induced hexagons are unchanged. Run `bash replay-transport.sh` to check the certificates.
+**Earlier endpoint refinement:** [Saturated-grid transport and exact certificates](SATURATED-TRANSPORT.md) prove that at most nine grids can have all six of their lines in six grids apiece. At the 120-grid endpoint the new bounds are **at least 211,275 induced hexagons** and **at most three triangular prisms outside grids** (previously 10 in this dossier and 18 from the baseline inequalities). At that stage the global bounds were unchanged. Run `bash replay-transport.sh` to check the certificates.
 
-Let G be a hypothetical strongly regular (99,14,1,2) graph, g its number of induced 3-by-3 rook grids, and n the number of unordered pairs of disjoint triangles with exactly two cross edges. **If g=120, then n≥1965**: at least **211251 induced hexagons**, and **at most 11 induced triangular prisms not contained in a grid**. The baseline inequalities give n≥1944 and at most 18 such prisms under the same hypothesis. We do **not** show g≤119 or improve the unconditional lower bound of 210474 induced hexagons.
+Let G be a hypothetical strongly regular (99,14,1,2) graph, g its number of induced 3-by-3 rook grids, and n the number of unordered pairs of disjoint triangles with exactly two cross edges. **If g=120, then n≥1965**: at least **211251 induced hexagons**, and **at most 11 induced triangular prisms not contained in a grid**. The baseline inequalities give n≥1944 and at most 18 such prisms under the same hypothesis. That earlier certificate did not rule out 120 grids or improve the unconditional lower bound of 210474 induced hexagons.
 
 [Cinna Davis's grid proof](https://github.com/1337isnot1337/conway-99/blob/main/research/grids-and-triangles/grid_intersections.md) proves g≤120, at most 15 grids through a root, and also the **unconditional** n≥1188. This corresponds to 210474 induced hexagons by [Reimbayev's count identity](https://arxiv.org/abs/2409.10620), 209286+n. The exact local conventions and incidence-support reduction below are Davis's.
 
@@ -45,4 +47,4 @@ Consequently S≥19 and n≥1944+19>1962. Since 3 times the total number of pris
 
 ## Replay
 
-Run the supplied shell script from this directory. The C++ code does not invoke a numerical optimizer. It enumerates finite necessary conditions, not full 99-vertex graphs. The output ends in one typed profile passing the finite search; §3 excludes it separately. The global frontier still requires excluding cases S≥19 under g=120, or the unconditional hexagon endpoint n=1188 (possible only at g=99 according to Davis's inequalities).
+Run the supplied shell script from this directory. The C++ code does not invoke a numerical optimizer. It enumerates finite necessary conditions, not full 99-vertex graphs. The output ends in one typed profile passing the finite search; §3 excludes it separately. The 120-grid endpoint is excluded by the proof linked above. The separate unconditional hexagon bound remains unchanged.
