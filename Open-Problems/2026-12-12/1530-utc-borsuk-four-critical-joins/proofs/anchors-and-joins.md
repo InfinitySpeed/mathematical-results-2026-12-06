@@ -25,6 +25,11 @@ Indeed the convex function u²+(1−u)²/4 on [2/5,3/5] is maximized at 3/5, wit
 
 The endpoint t=−1/4 cannot be included: the five vertices of a regular four-simplex on S³ have all off-diagonal inner products −1/4; any four may serve as anchors but the fifth requires a fifth color. No assertion is made for t<−1/4. The constant 399/400 is an explicit squared ratio, not a sharp ratio.
 
+
+**Solid extension, when 0≤t<1.** The same diameter estimate holds for the entire solid convex set `||x||≤1, x·a_i≥t (i=1,...,4)`, even without imposing pairwise feasibility on this set. In q coordinates of x now Q=q·q≤1+κ(T−1)², and for y similarly, while
+`||x−y||²/(1−t)=Q+R−2q·r−κ(T−U)²`.
+When T,U≥1, the common-color lower bound on `q·r−κ(T−1)(U−1)` remains valid unchanged (only an upper bound on Q,R was used there); the displayed distance is then at most twice 399/400. If T≤1≤U, use Q≤T², R≤1+κ(U−1)² and q·r≥TU/16. Since (U−1)²−(U−T)²≤0, the distance quotient is at most `1+T²−TU/8≤1+T²−T/8≤15/8`. If T,U≤1 it is at most `T²+U²−TU/8≤15/8`, by maximizing the separately convex function on the square corners. This also handles q=0 by arbitrary consistent tie-breaking. Thus even before assuming its actual diameter, each region has diameter at most sqrt(399/400) times the anchor chord length.
+
 **Limit of a dimensional extrapolation.** In dimension d the same Gram identity has κ=t/(1+(d−1)t). For d=19, t=1/18, κ=1/36, use 19 mutual-dot-t anchors. Two nonnegative q vectors both have first entry 2/5, have exactly nine further entries 1/3 on mutually disjoint supports, and are zero elsewhere. Their norm identities hold: T=17/5, q·q=1+4/25, and κ(T−1)^2=4/25. Thus they define actual unit vectors, each with all its anchor products ≥t. Their mutual product is t by the identity and q·r=4/25. Both have the same **unique** maximum coordinate, so this rule fails for that valid diameter set in R¹⁹. It does not refute an arbitrary 19-coloring or any four-dimensional statement.
 
 ## 2. Three parts on S² below the tetrahedron angle
