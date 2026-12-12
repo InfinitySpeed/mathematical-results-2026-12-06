@@ -5,7 +5,7 @@
 
 **Equality in the unconditional bound:** The [210,474-hexagon equality analysis](EQUALITY-1188.md) shows that every vertex must lie on a triangle in six grids, and at least three vertices must lie on two such triangles, so there are at least 34 in total. The unconditional bound is not increased.
 
-**Latest result:** The [global grid-incidence filter](RED-FILTER.md) strengthens the conditioned bound at 120 grids to **211,254 induced hexagons** and **at most 10 triangular prisms outside grids**. Run `bash replay-red.sh` for this strengthening. The first, weaker certificate remains documented below.
+**Latest result:** [Saturated-grid transport and exact certificates](SATURATED-TRANSPORT.md) prove that at most nine grids can have all six of their lines in six grids apiece. At the 120-grid endpoint the new bounds are **at least 211,275 induced hexagons** and **at most three triangular prisms outside grids** (previously 10 in this dossier and 18 from the baseline inequalities). The global bounds of 120 grids and 210,474 induced hexagons are unchanged. Run `bash replay-transport.sh` to check the certificates.
 
 Let G be a hypothetical strongly regular (99,14,1,2) graph, g its number of induced 3-by-3 rook grids, and n the number of unordered pairs of disjoint triangles with exactly two cross edges. **If g=120, then n≥1965**: at least **211251 induced hexagons**, and **at most 11 induced triangular prisms not contained in a grid**. The baseline inequalities give n≥1944 and at most 18 such prisms under the same hypothesis. We do **not** show g≤119 or improve the unconditional lower bound of 210474 induced hexagons.
 
