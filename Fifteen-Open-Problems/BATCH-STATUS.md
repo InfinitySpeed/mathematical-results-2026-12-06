@@ -181,3 +181,7 @@ All six proof and replay files from these two occurrences read back byte-for-byt
 ### 16:45 UTC follow-through, 12 December
 
 - **#11:** [Two-row site-percolation alignment](batches/80-percolation-ladder-alignment.md). One scoped extremal theorem: keeping the larger site probability in the same row at every unequal column uniquely maximizes crossing, up to reversing the rows, for all interior probabilities and arbitrary inhomogeneous pairs. Exact public replay: 9,330 alignment comparisons, including 6,664 strict; 330 independent flood-fill controls. These are controls, not hypotheses. No change to the infinite-lattice threshold or to the 500-per-topic status.
+
+### 18:45 UTC follow-through, 12 December
+
+- **#11:** [Joint site/bond alignment and the three-column minimum](batches/81-percolation-site-bond-alignment.md). Two scoped assertions: joint alignment exactly maximizes two-row crossing with arbitrary independent site and horizontal bond probabilities and independent-of-these rung availability (including correlated rungs), and three-column minimization has an exact criterion with a counterexample to always alternating. Exact replay: 4,608 comparisons, 4,224 strict, 288 independent flood-fill controls, plus eight counterexample orientations. These are controls, not hypotheses. Baseline corrected to Seung v3, [0.5642, 0.6198], for infinite square-lattice site percolation; no threshold improvement or 500-per-topic completion.
