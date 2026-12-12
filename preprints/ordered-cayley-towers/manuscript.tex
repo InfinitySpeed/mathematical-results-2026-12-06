@@ -1,5 +1,5 @@
-\documentclass[11pt]{amsart}
-\usepackage[margin=1in]{geometry}
+\documentclass[10pt]{amsart}
+\usepackage[margin=0.68in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{amssymb,booktabs}
@@ -12,101 +12,49 @@
 \newcommand{\Z}{\mathbb Z}
 \title{Cycle lengths in ordered towers of Cayley graphs}
 \author{InfinitySpeed}
-\date{12 December 2026. Preprint, version 1.}
+\date{12 December 2026. Preprint, version 2.}
 \subjclass[2020]{05C38, 05C25, 20F16, 20F18, 06F15}
 \keywords{Cycle lifting, left-orderable groups, nilpotent groups, Erd\H{o}s--Gy\'arf\'as conjecture}
 \begin{document}
 \begin{abstract}
-A cycle of length \(L\) in a left-orderable Cayley quotient guarantees, over an
-abelian normal kernel, a simple cycle upstairs of length \(L\), \(2L\), or \(4L\).
-For a central kernel the factor \(4\) is unnecessary; both largest factors are optimal. A separate local bound applies to class-two voltage covers without an ordering.
-The mechanism is an extremal translate that meets the original cycle in exactly one
-vertex. It works for all cycle lengths, and can be iterated through normal towers.
-Consequently the Erd\H{o}s--Gy\'arf\'as property holds for every Cayley graph of valence
-at least three on a group with a finite normal tower of torsion-free abelian factors,
-including every left-orderable virtually polycyclic group. For torsion-free nilpotent
-groups, the sharp uniform dyadic bounds at classes \(1,2,3,4,5\) are
-\(4,8,16,16,32\); for class \(c\geq4\) the bound is \(2^c\).
+A marked cycle of length \(L\) in a left-orderable Cayley quotient forces length \(L,2L\), or \(4L\) over an abelian kernel, and \(L\) or \(2L\) over a central kernel. Both factors are sharp. We give tower bounds, a sharp local class-two voltage bound, and optimal dyadic lengths \(4,8,16,16,32\) in torsion-free nilpotency classes one through five.
 \end{abstract}
+
 \maketitle
+\setlength{\abovedisplayskip}{5pt plus 2pt minus 1pt}\setlength{\belowdisplayskip}{5pt plus 2pt minus 1pt}
 
 \section{The lifting theorem}
 
-A group \(Q\) is left-orderable if it has a total order invariant under left
-multiplication. We use right generator multiplication in its Cayley graph,
-so left translation is a graph automorphism. If directions in a generating
-alphabet coalesce in a quotient, we keep their labels. The resulting marked
-quotient graph can have parallel labeled edges; a circuit consisting of two
-different parallel edges is allowed there. All cycles in the final simple
-Cayley graph have distinct vertices before the return and length at least three.
-
-Burkhart~\cite{B} lifts symmetric figure-eights through abelian kernels in
-the study of finite odd-order groups. The argument here forces the needed
-single intersection by an order extremum, works for every length \(L\), and,
-in central extensions, retains a condition that allows iteration even if an
-intermediate group is not itself orderable.
+A left order is a total order invariant under left multiplication. Walks multiply generators on the right. Quotients keep generator marks, so a marked circuit on two different parallel edges may have length two; ordinary simple Cayley cycles have length at least three. In contrast with Burkhart's odd-order setting~\cite{B}, we use an order extremum to force a single intersection.
 
 \begin{theorem}\label{lift}
 Let \(G\to Q\) be a quotient with abelian kernel and with \(Q\) left-orderable.
-A simple marked cycle of length \(L\ge2\) in the quotient gives a simple
-marked cycle of length \(L\), \(2L\), or \(4L\) upstairs. If the kernel is
+A simple marked cycle of length \(L\ge2\) in the quotient guarantees a simple
+marked cycle of length \(L\), \(2L\), or \(4L\) upstairs, over the given cycle and a translate of it. If the kernel is
 central, only \(L\) or \(2L\) is needed. The factors \(4\) and \(2\),
 respectively, are best possible even for \(L=4\) in ordinary simple Cayley graphs.
 \end{theorem}
 
 \begin{proof}
-Let \(m,M\) be the least and greatest vertices on the cycle \(C\). The left
-translate \((Mm^{-1})C\) has least vertex \(M\) and every other vertex strictly
-above \(M\). Thus the cycles meet only at \(M\). The construction uses both cycles; it does not assert a
-restriction on the voltage order or length of the direct lift of the given cycle alone.
-Rebase both there and lift their marked words from the same vertex. Denote the
-two paths by \(U,V\) and their endpoints relative to the starting vertex by
-\(a,b\) in the kernel. We may translate the starting vertex to the identity.
-If one endpoint is trivial, that lift is already closed.
-When \(a=b\) use \(U\) followed by the reverse of \(V\); when \(a=b^{-1}\) use
-\(U\) followed by \(aV\). In the remaining case use
+Let \(m,M\) be the extremes of the cycle \(C\). The translate \((Mm^{-1})C\) has minimum \(M\), so the cycles share only \(M\). Rebase there and lift both words from the identity, obtaining paths \(U,V\) with kernel endpoints \(a,b\). A trivial endpoint gives length \(L\); if \(a=b^{\pm1}\), join the paths with matching endpoints to get length \(2L\). Otherwise the commutator concatenation
 \[
-             U\; (aV)\; (bU)^{-1}\; V^{-1},
+U\;(aV)\;(bU)^{-1}\;V^{-1}
 \]
-where inverse on a path means reversal. The corner labels
-\(1,a,ab,b\) are distinct, and commutation makes the concatenation close. At the common vertex the incident
-edges of the two circuits lead to quotient vertices on opposite sides in the order,
-so no reversal is introduced. Internal vertices of different quotient circuits cannot coincide.
-For two lifted copies of the same quotient circuit, corresponding internal
-vertices differ by a nontrivial left translation, so the concatenation is simple.
-
-If the kernel is central, the two endpoints agree: the marked words are cyclic
-rotations, hence their products are conjugate. For length two, the distinct
-edge marks make the two-edge input circuit nonbacktracking and each lift retains
-those marks. Sharpness is established in Section~\ref{sharp}.
+closes, with distinct corners \(1,a,ab,b\). The two quotient interiors are disjoint, and the two copies of each path differ by a nontrivial translation, so the cycle is simple. At the shared base the two circuits lead to opposite sides in the order; for length two the two marks are distinct. With central kernel, the two cyclically rotated words have conjugate, hence equal, endpoints, so \(4L\) is unnecessary. See Section~\ref{sharp} for sharpness.
 \end{proof}
 
-\paragraph{Preserving extremal data through a central tower.}
-Suppose \(G_j\to G_{j-1}\to\cdots\to G_0=Q\) is a tower with central kernels,
-where only \(Q\) is assumed left-orderable. Start at a cycle of length \(L\)
-in \(Q\). Inductively maintain a simple marked cycle in the current group whose
-projection to \(Q\) has its least and greatest vertices each appearing exactly
-once around the cycle. This is automatic at stage zero. Translate the current
-cycle by \(x_Mx_m^{-1}\), where \(x_m,x_M\) are these unique extreme vertices
-upstairs. The projected vertex sets meet only at \(M\), and the actual cycles
-meet there at the same chosen vertex \(x_M\). The two words again have equal
-central voltage. If the voltage is trivial, lift the first cycle. Otherwise
-combine the two lifts at length twice the current length.
-In the projection to \(Q\), the meeting point is interior to the combined
-order interval, so both new extremes still occur only once. This proves:
+\paragraph{Central towers.}
+Maintain a cycle whose projection to the bottom ordered group visits each extremum once. If their preimages on the cycle are \(x_m,x_M\), translate by \(x_Mx_m^{-1}\). The projected supports meet only at \(M\) and the actual cycles meet only at \(x_M\). The two rotated words have the same central voltage. If zero, take a single lift; otherwise join one lift with the reverse of the other to double the length. The shared point is interior to the combined order interval, so both new extremes are still visited once.
 
 \begin{corollary}\label{central}
-An \(r\)-step central tower over a left-orderable Cayley quotient lifts a
-simple marked length \(L\ge2\) to length \(2^jL\) for some \(0\le j\le r\).
+An \(r\)-step central tower over a left-orderable Cayley quotient carries the existence of a simple marked cycle of length \(L\ge2\) to a cycle of length \(2^jL\), \(0\le j\le r\).
 An \(r\)-step abelian tower with all lower groups left-orderable has the
 same conclusion with \(0\le j\le 2r\).
 \end{corollary}
 
-The second assertion uses Theorem~\ref{lift} at each step with the order on that
-step's lower group; there is no need to preserve the same projection or extremes.
-In particular, these mechanisms preserve the odd part of a witnessed cycle length.
+For the abelian assertion, use the order on each lower group in Theorem~\ref{lift}. Both bounds preserve the odd part of \(L\); neither concerns the direct lift of a prescribed cycle.
 
-\section{A consequence for solvable groups}
+\section{Torsion-free abelian towers}
 
 \begin{theorem}\label{tower}
 Suppose \(G\) has a normal series of length \(r\) in which each factor is
@@ -155,14 +103,7 @@ of length at most \(4^h\).
 \end{corollary}
 
 \begin{proof}
-Such a group is amenable and all its subgroups are finitely generated.
-By the local indicability theorem of Witte Morris~\cite{Morris}, each
-nontrivial subgroup surjects onto \(\Z\). Iteratively take the kernel of the
-map from the current subgroup to its abelianization modulo torsion.
-Each kernel is characteristic in its predecessor and hence normal in \(G\).
-Each nontrivial step reduces Hirsch number by at least one, by additivity
-along extensions. A subgroup of Hirsch number zero is finite and, since
-left-orderable, trivial. This gives a tower of length at most \(h\).
+By Witte Morris~\cite{Morris}, this amenable left-orderable group is locally indicable. All its subgroups are finitely generated. Iterate the characteristic kernel of abelianization modulo torsion; each nontrivial step lowers Hirsch number by at least one, by additivity. Hirsch number zero gives a finite subgroup, hence the trivial subgroup by orderability. Apply Theorem~\ref{tower}.
 \end{proof}
 
 \section{Torsion-free nilpotent groups}
@@ -249,24 +190,7 @@ adds \(e_j\), and the reversed step subtracts it. Thus each \(t\)-arc must
 cancel with its reverse in any closed word, and the net \(p\)-exponent also
 vanishes.
 
-There is no cyclically reduced closed word of length four or eight.
-With two runs of each letter, the form \(p^a t^b p^{-a}t^{-b}\) would require a
-nonempty finite set of \(t\)-arc indices to be invariant under a nonzero
-integer shift. With three runs of each letter, the lengths on both sides
-must be \(2,1,1\), and after rotation and possible reversal the word has form
-\(t^2p^a t^{-1}p^b t^{-1}p^c\). Matching positive arc indices \(\{0,2\}\) to
-negative indices \(\{2+a,a+b\}\) forces \(a=-2,b=1\) but fails at \(a+b=-1\).
-With four runs of each, all runs have length one. Adjacent opposite \(t\)-steps
-cannot cancel across a single \(p\)-step, so the \(t\)-steps must cancel in opposite
-positions. If \(\epsilon_i\) is the sign of the intervening \(t_i\) and
-\(\delta_i\) the sign of the \(p\)-step immediately after it, opposite cancellation
-forces \(\delta_i+2\epsilon_{i+1}+\delta_{i+1}=0\) for all \(i\).
-This makes all \(\epsilon_i\) equal, a contradiction. A single run and pure
-words are excluded by the zero exponents. Theorem~\ref{lift} therefore yields
-a 16-cycle. The two squares based at zero obtained by rebasing
-\((0,1,3,2,0)\) and its translate by three have voltages
-\(e_{-2}-e_{-3}\) and \(e_1-e_0\) after translation to the basepoint; their
-commutator gives an explicit realizing cycle.
+For a cyclically reduced closed word of length four or eight, both letter exponents are zero. Pure words and a single run of either letter are impossible. With two runs per letter, \(p^at^bp^{-a}t^{-b}\) would force a finite nonempty arc set to be invariant under shift \(a\ne0\). With three per letter, the form \(t^2p^at^{-1}p^bt^{-1}p^c\) has arc sets \(\{0,2\}\) and \(\{2+a,a+b\}\); equality forces \(a=-2,b=c=1\), which fails. With four runs per letter all lengths are one. Adjacent opposite \(t\)-steps cannot cancel across one \(p\)-step, so opposite positions must pair. Their signs \(\epsilon_i\) and following \(p\)-signs \(\delta_i\) then satisfy \(\delta_i+2\epsilon_{i+1}+\delta_{i+1}=0\); all \(\epsilon_i\) agree, a contradiction. The theorem gives a 16-cycle. Explicitly, the rebased squares \((0,1,3,2,0)\) and its translate by three have voltages \(e_{-2}-e_{-3}\) and \(e_1-e_0\) after translation to the basepoint; their commutator realizes length 16.
 
 \section{A class-two voltage bound without an ordering}
 
@@ -317,41 +241,21 @@ left-translation anchors: an anchor is a corner at the start of a forward
 copy or at the end of a reversed copy, and consecutive traversals use
 different loops. Thus no internal vertices collide.
 
-For optimality, take the base to be the indicated two cycles alone, and give
-the loops the two standard generators in the integral Heisenberg group.
-The lift has two kinds of length-\(L\) chains between junction vertices. Every
-simple cycle in it contracts to a cyclically reduced closed walk in the
-two marked generators. Such a walk visiting both directions has at least
-four occurrences of \emph{each}. A generator occurring exactly twice would
-give, up to rotation, \(ab^j a^{-1}b^{-j}\) with \(j\ne0\), and the central
-coordinate \(j\) cannot vanish. A one-direction closed walk is impossible.
-Hence the girth is exactly \(8L\). Reducing the integer Heisenberg coordinates
-modulo \(M\ge65\) preserves all equalities and inequalities used for words
-of length at most eight, so finite covers attain the same bound.
+For sharpness, use the two base cycles alone, with integral Heisenberg voltages \(a,b\). A simple cycle contracts to a cyclically reduced closed connector word. Each generator has zero net exponent. A one-generator word cannot close, and exactly two occurrences of one generator would give a commutator \(ab^ja^{-1}b^{-j}\) up to rotation and exchange, with \(j\ne0\). Thus at least four occurrences of each are needed. The girth is \(8L\). Reducing the integer coordinates modulo \(M\ge65\) preserves the comparisons through eight connector letters, so finite covers are also sharp.
 \end{proof}
 
-\section{Scope}
-
-The results hold through arbitrary finite depths of the stated towers and
-do not assert the unrestricted Erd\H{o}s--Gy\'arf\'as conjecture, or assert
-anything for every solvable group. Some nilpotent groups are metabelian,
-but the theorem crosses that boundary: for example \(UT_5(\Z)\) is
-torsion-free, of class four, and has nonabelian derived subgroup.
-The cycle-lifting theorem itself concerns all starting lengths, not just
-powers of two. The analogues for larger classes with torsion and without
-orderable quotient towers remain outside the result. This preprint is AI-assisted;
-priority and external peer review remain to be checked.
+The torsion-free class-four group \(UT_5(\Z)\) is not metabelian. Neither all solvable groups nor the unrestricted conjecture is covered. AI-assisted preprint; no external review.
 
 \begin{thebibliography}{9}
 \bibitem{B} M. C. Burkhart, \emph{Odd-ordered Cayley graphs satisfy Erd\H{o}s--Gy\'arf\'as},
-arXiv:2611.05060, 2026. \url{https://arxiv.org/abs/2611.05060}.
+\href{https://arxiv.org/abs/2611.05060}{arXiv:2611.05060} (2026).
 \bibitem{Morris} D. W. Morris, \emph{Amenable groups that act on the line},
 Algebr. Geom. Topol. 6 (2006), 2509--2518. \url{https://doi.org/10.2140/agt.2006.6.2509}.
 \bibitem{Ordering} C. Bodart, L. Ciobanu, G. Metcalfe,
 \emph{Ordering groups and the Identity Problem}, J. Algebra.
-\url{https://www.sciencedirect.com/science/article/pii/S0021869325006350}.
+\href{https://www.sciencedirect.com/science/article/pii/S0021869325006350}{journal link}.
 \bibitem{ET} A. Elkasapy and A. Thom, \emph{On the length of the shortest non-trivial
 element in the derived and the lower central series}, J. Group Theory 18 (2015),
-793--804. \url{https://arxiv.org/abs/1311.0138}.
+793--804. \href{https://arxiv.org/abs/1311.0138}{arXiv:1311.0138}.
 \end{thebibliography}
 \end{document}

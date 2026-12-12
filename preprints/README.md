@@ -1,6 +1,6 @@
 # Preprints
 
-These manuscripts are archived for review. They are AI-assisted preprints, not peer-reviewed publications. The accompanying sources and replays are preserved with each version.
+These manuscripts are archived for review. They are AI-assisted preprints, not peer-reviewed publications. The links below point to the condensed, corrected version 2. [Version 1](https://github.com/InfinitySpeed/mathematical-results/tree/39b427640112d248b8dc2904314c9f02a36e8e4b/preprints) remains available with its sources and replays.
 
 | Preprint | Scope | Files |
 | --- | --- | --- |
