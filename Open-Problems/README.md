@@ -48,3 +48,5 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 - **2026-12-12 19:00 UTC — [Ramsey R(5,5), cyclic multiplicity](2026-12-12/1900-utc-ramsey-55-cyclic-multiplicity/).** Four stages, 11 scoped tests. Catalogue of the first three defect levels up to affine maps and colour exchange; unique Exoo optimum and gap to 172. No unrestricted bound change.
 
 - **2026-12-12 19:30 UTC — [Quantitative edge Folkman residue subfamily](2026-12-12/1930-utc-edge-folkman-residue-colourings/).** Four stages, 12 scoped tests. Exact census of 546 sectors; ten ordinary colourings rescue direction failures, eight triangular K4-free cases remain. No unrestricted bound change.
+
+- **2026-12-12 20:00 UTC — [Carmichael totient unitary packets](2026-12-12/2000-utc-carmichael-totient-unitary-packets/).** Four stages, ten scoped tests; exact support-hitting criterion for unitary replacements, 1,104 scoped input packets, and an independently verified failure of singleton-only conditions. No overall bound change.
