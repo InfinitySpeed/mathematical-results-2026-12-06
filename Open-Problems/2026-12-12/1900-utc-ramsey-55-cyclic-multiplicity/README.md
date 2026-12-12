@@ -1,0 +1,11 @@
+# R(5,5) and the shape of the 43-vertex circulant obstruction
+
+Dated baseline: 2026-12-12 19:00 UTC, before numerical tests.
+
+**Open question.** Does every two-colouring of the edges of the complete graph on 43 vertices have a monochromatic 5-clique? Equivalently, is R(5,5)=43? More quantitatively, what is the unrestricted minimum number of monochromatic 5-cliques in such a colouring?
+
+- [Exoo (1989)](https://doi.org/10.1002/jgt.3190130113) gives a colouring on 42 vertices with none, hence R(5,5)>=43. [Angeltveit and McKay (2026), Theorem 1.1](https://arxiv.org/abs/2409.15709) give R(5,5)<=46. For a hypothetical counterexample on 43 vertices, every vertex has degree between 18 and 24, by R(4,5)=25 applied to each colour neighbourhood. This does not imply regularity or cyclic symmetry.
+- [Ge, Jayasooriya, Qiu, Sun and Yuan, §§1–3](https://arxiv.org/abs/2212.12630) analyse Exoo's cyclic colouring of K43 with 43 monochromatic 5-cliques and its noncyclic descendants. [The later red-deletion manuscript](https://rstation.ai/problems/ramsey_5_5/papers/17) is scoped to one-way edits of that seed. [Rigidity certificates](https://github.com/techno-optimist/r55-rigidity-certificates) and [independent reported search](https://github.com/Quasaria/ramsey-5-5-search) include noncirculant two-defect candidates; the circulant number is not the unrestricted minimum.
+- [Radziszowski survey DS1.18, §2.1 Table Ia notes (e), (i)](https://www.cs.rit.edu/~spr/ElJC/ejcram18.pdf#page=5) and [Ivanov's direct enumeration](https://github.com/vladi160/ramsey) already exclude a zero-defect circulant. Do not count this as an advance. Every 5-set translation orbit in Z43 has length 43, so Exoo's example and this prior exclusion already give cyclic minimum exactly 43. The new computational target is the **full multiplicity distribution by degree and symmetry, and the number and affine orbits of optimal and near-optimal length sets**, not those two known results. No priority claim is made without further corroboration.
+
+Exploratory plan: build exact orbit-based counts, then adapt degree and multiplier screens and independent direct clique replays to the observed low-defect histogram. Results and any untested hypotheses will be archived separately.
