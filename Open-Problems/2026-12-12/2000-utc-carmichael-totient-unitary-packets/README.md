@@ -1,0 +1,7 @@
+# Carmichael's totient conjecture: unitary-packet obstructions
+
+Literature gate, 2026-12-12 20:00 UTC, before experiments. Carmichael's conjecture states that every nonempty preimage of Euler's totient function has at least two elements, equivalently there is no integer x such that phi(y)=phi(x) only for y=x. This is not the problem of recognizing Carmichael pseudoprimes.
+
+- [Ford, The Distribution of Totients, Theorem 6 and §7.3](https://www.ford126.web.illinois.edu/wwwpapers/totients.pdf) gives the enormous published lower bound and states the Carmichael–Klee one-prime transfer rule (Lemma 7.2). That exponent is a tower and must not be confused with ten thousand decimal digits.
+- [Ford, Sieving very thin sets of primes](https://www.ford126.web.illinois.edu/wwwpapers/recurs.pdf) studies the associated recursive prime closure. [Palomar's author page](https://mathdiscoveries.org/results/carmichael-totient) lists a separate mechanically checked lower bound far smaller than Ford's bound. Neither is a general resolution.
+- This pass studies local collisions between products of whole prime powers: for a unitary divisor d of a hypothetical unique preimage x, which other small packets have the same totient and could replace d? Then, can multiple possible replacements sharpen a necessary condition on the support of x beyond using a single replacement witness? A claim about a restricted packet bank is not a global advance, and no search for a new overall lower bound is claimed.
