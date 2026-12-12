@@ -156,3 +156,11 @@ Independent replay counts are distinct from hypotheses: the 365,000 Hadamard com
 - **#2:** [Two obstructions in the primitive mod-three Williamson spectrum at length 669](batches/73-williamson-223-spectrum.md). No opposite pair of projected squares, no equal triple, hence at least three distinct values. Two scoped assertions, not a construction or unrestricted nonexistence result.
 
 All replays checked after readback. Eight scoped mathematical assertions tested; no claim of completing 500 hypotheses on any lane, independent priority, or solving an unrestricted conjecture.
+
+### 13:45 UTC follow-through, 12 December
+
+- **#9:** [Smaller-deck reconstruction at twin multiplicity 2t+1](batches/74-twin-class-threshold-2t-plus-one.md). Tightens the previous sufficient threshold 3t+1, including recognition against arbitrary deck competitors. One scoped assertion.
+- **#11:** [High-density expansion for square-lattice site-percolation strips](batches/75-percolation-strip-rate.md). Exact first two terms at every fixed width with row-dependent closure rates. Seven scoped hypotheses; 1,220,102 finite controls are not hypotheses. No infinite-plane threshold improvement.
+- **#12:** [Sharp affine moment certificate for foams](batches/76-foam-affine-moment-certificate.md). Exact bounds on a shared affine orbit, a geometric decrease of its objective gap, and a sharp affine Hessian interval. Three scoped assertions, not a global Weaire–Phelan result.
+
+Eleven scoped tests in this pass. None of the 500-per-topic targets is completed here.
