@@ -12,7 +12,7 @@
 \newcommand{\Z}{\mathbb Z}
 \title{Sharp power-of-two cycles in metabelian Cayley graphs}
 \author{InfinitySpeed}
-\date{12 December 2026. Preprint, version 2.}
+\date{12 December 2026. Preprint, version 3.}
 \keywords{Erd\H{o}s--Gy\'arf\'as conjecture, Cayley graphs, metabelian groups, voltage walks}
 \subjclass[2020]{05C38, 05C25, 20F16}
 \begin{document}
@@ -76,12 +76,12 @@ All generator images have order at most two, and there are at least three direct
 Cyclic \(C_4\), degree at least three & 16 & 27 \\
 Cyclic \(C_5\), two directions with images of orders five and distinct up to sign & 16 & 51 \\
 Cyclic \(C_6\), images of orders six and three; or of orders three and two & 16 & 45; 50 \\
-Cyclic \(C_{2h}\), \(y=h x\), \(t^2=1\), \(|x|=2h\), \(h\geq2\) & 32 & 27, 50, 63, 55 \\
-Independent involution \(t\): \(|x|=m\geq3\), \(|y|=2\), \(y\notin\langle x\rangle\) & 32 & 50, 60, 55 \\
+Cyclic \(C_{2h}\), \(y=h x\), \(t^2=1\), \(|x|=2h\), \(h\geq3\) & 32 & 50, 63, App.~\ref{ladder} \\
+Independent involution \(t\): \(|x|=m\geq4\), \(|y|=2\), \(y\notin\langle x\rangle\) & 32 & 60, App.~\ref{ladder} \\
 \bottomrule
 \end{tabularx}
 \end{center}
-For the half-turn use 27/50 for \(h=2,3\), 63 for \(4\le h\le6\), and 55 otherwise. For the independent case use 50 for \(m=3\), 60 for \(4\le m\le6\), and 55 otherwise (including \(m=\infty\)). The elementary two-quotient certificates use rank at most three.
+The half-turn \(h=2\) uses the \(C_4\) row; \(h=3\) uses 50 and \(4\le h\le6\) uses 63. Independent \(m=3\) uses the \(C_6\) row and \(4\le m\le6\) uses 60. All larger cases (including \(m=\infty\)) follow from Appendix~\ref{ladder}. Two-quotient certificates use rank at most three.
 
 \section{Two directions when one image is noninvolutive}
 
@@ -159,7 +159,7 @@ This gives a simple length-sixteen cycle.
 \paragraph{Involutive image and lift.}
 If \(y\ne0\), \(2y=0\), and \(t^2=1\), then either \(y\) is the half-turn of
 the even cyclic group \(\langle x\rangle\) or is independent of it.
-The two marked involution lines apply, giving bound \(32\).
+Use the marked involution lines and the small cases specified below the table; the bound is \(32\).
 
 If there is no noninvolutive image in \(S\), the images generate an elementary abelian
 two-subgroup, covered by the first marked line. Otherwise the preceding paragraphs
@@ -236,10 +236,7 @@ at most \(32\), and lamp-coordinate differences do too. These finite connected g
 have unbounded order as \(m\) grows, since \(p\) has order \(m\).
 File 63 gives a second infinite family with cyclic quotient \(C_{12}\).
 
-\section{Certificate semantics}
-A rooted tree gives sections for the marked quotient. Non-tree arc voltages are formal integer coordinates mapping to the actual abelian kernel. Relations at a table node are assumed to vanish in that kernel. A closed candidate is simple unless two positions over the same quotient vertex collide. Each collision yields an integer relation whose invariant span contains a listed child; strict lattice growth in a finite table makes the branching exhaustive. Terminal checks give a simple cycle or a simple quotient cycle with dyadic voltage order. Exact integer membership, not rational span, is required. The archive maps every input to its proof and replay command; witness scans are not a bound on kernel size.
-
-AI-assisted preprint. The unrestricted conjecture and priority are not settled here.
+The finite certificates use the soundness criterion in Appendix~\ref{soundness}. They cover arbitrary abelian kernels, not just finite model scans. AI-assisted preprint; the unrestricted conjecture and priority are not settled here.
 
 \begin{thebibliography}{10}
 \bibitem{Burkhart}
@@ -248,14 +245,37 @@ M. C. Burkhart, \emph{Odd-ordered Cayley graphs satisfy Erd\H{o}s--Gy\'arf\'as},
 \bibitem{DD}
 G. Ducoffe and B. Dumitru, \emph{Towards a more structured search for
 Erd\H{o}s--Gy\'arf\'as counter-examples},
-\href{https://arxiv.org/abs/2609.28594}{arXiv:2609.28594}.
+\href{https://arxiv.org/abs/2609.28594}{arXiv:2609.28594} (2026).
 \bibitem{Ghasemi}
 M. Ghasemi and R. Varmazyar, \emph{On the Erd\H{o}s--Gy\'arf\'as conjecture for some Cayley graphs},
-Matemati\v{c}ki Vesnik. \href{https://euclid.matf.bg.ac.rs/index.php/vesnik/article/download/mv21104/pdf/259}{journal PDF}.
+\href{https://euclid.matf.bg.ac.rs/index.php/vesnik/article/download/mv21104/pdf/259}{Matemati\v{c}ki Vesnik}.
 \bibitem{Davis}
-C. Davis, \emph{Abelian covers of a singly subdivided tetrahedron}, online proof.
-\href{https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/}{online proof}.
+C. Davis, \href{https://itsdavis.com/solved-conjectures/results/erdos-gyarfas-abelian-covers/proof/}{\emph{Abelian covers of a singly subdivided tetrahedron}}.
 \bibitem{certificates}
-InfinitySpeed, prior marked quotient proofs with executable certificates, notes 27, 45, 50, 51, 54, 55, 60, 63; accompanying archive.
+InfinitySpeed, \href{https://github.com/InfinitySpeed/mathematical-results/blob/main/preprints/metabelian-cayley-cycles/verification.md}{certificate map and replay instructions}; \href{https://github.com/InfinitySpeed/mathematical-results/blob/main/preprints/metabelian-cayley-cycles/reproducibility.zip}{complete archive}. Historical source snapshot: \texttt{8fd818c}.
 \end{thebibliography}
+
+\clearpage
+\appendix
+\section{The separated ladder}\label{ladder}
+Suppose \(t^2=1\) and the images of \(p^it^e\), \(0\le i\le6\), \(e=0,1\), are all distinct. This holds for the cyclic half-turn when \(h\ge7\), and for independent \(tA\) when \(m\ge7\) or \(m=\infty\). Write \(T\) for conjugation by \(p\) on \(A\), put \(t_i=p^itp^{-i}\), and let \(x=t_0t_1\). In additive notation \(t_it_0=-\sum_{j<i}T^jx\), by telescoping the products \(t_jt_{j+1}\). Conjugation by \(t\) negates each \(t_it_0\) since both factors are involutions.
+
+In the normal form \(v t^e p^i\), right multiplication by \(p^{\pm1}\) changes the level by \(\pm1\); right multiplication by \(t\) toggles \(e\) and changes \(v\) by the alternating signed voltage \(\sum_{j<i}T^jx\), up to a global sign. Different level/parity pairs cannot collide. A level string means taking one \(t\)-step at each listed level, with monotone \(p\)-moves between them and back to the start. Putting \(P=1+T+T^2\), the following strings each have length 32 and zero formal total voltage. On subtracting prefix voltages only at equal level/parity pairs, one gets these differences, up to sign:
+\[
+\begin{array}{c|l}
+03653056 & Px, T^5x, (P+T^5)x, (P-T^5)x\\
+63013610 & T^3Px, x, (T^3P+1)x, (T^3P-1)x\\
+15610650 & x, T^5x, (1+T^5)x, (1-T^5)x .
+\end{array}
+\]
+If \(x=0\) or \(Px=0\), use the quotient rectangle from levels 0 to 1 or 0 to 3, respectively; its simple lift has length 4 or 8. Otherwise, collisions in the first two strings imply \(Px=sT^5x\) and \(T^3Px=s'x\) for signs \(s,s'\), hence \(T^8x=ss'x\). A collision in the third gives \(T^5x=qx\) for a sign \(q\). From \(5\cdot5-3\cdot8=1\) we obtain \(Tx=qss'x\). If \(Tx=x\), then \((3-s)x=0\), so the length-4 quotient rectangle lifts to a simple cycle of length 4 times the dyadic order of \(x\), at most 16. If \(Tx=-x\), the literal word \texttt{0000212021121212}, with \(0=p,1=p^{-1},2=t\), stays in levels 0--4, has zero total voltage, and the same-position differences are all \(\pm x\), by the step rule above. This gives a simple length-16 cycle. Thus either a length-32 string is simple or a shorter dyadic cycle exists.
+
+\section{Soundness of the integer certificates}\label{soundness}
+\begin{lemma}
+Let \(F\) be the free abelian group of non-tree arc coordinates of a finite marked quotient, and \(K\) the kernel of the voltage map \(F\to A\) in the actual lift. Suppose a finite decision table starts at a lattice contained in \(K\). At a node \(L\), let a marked word return to its initial quotient vertex with endpoint voltage in \(L\). For every possible same-position collision before the return, with difference \(d\), require a listed child lattice \(L'\supsetneq L\) contained in the integer span of \(L\) and formal vectors representing conjugates of the voltage of \(d\). Terminal nodes must give a collision-free word, a certified dyadic-order lift of a simple quotient cycle, or a contradiction to the marked input. Then for every admissible lift some listed cycle is simple.
+\end{lemma}
+\begin{proof}
+A rooted tree chooses sections, so each non-tree arc has a formal voltage and vertex comparisons take place only above a common quotient position. If the word is not already simple, an actual collision puts its difference in \(K\). Differences of path voltages at a common endpoint translate by conjugation; hence the indicated child remains inside \(K\). Strict inclusion in a finite table prevents endless descent. A contradictory marked input cannot occur in an admissible lift. A simple quotient cycle of voltage of order \(d\) lifts to a simple cycle after exactly \(d\) rounds: positions within a round have distinct projections and different rounds have distinct voltage powers. Lattice membership is exact: adjoining a vector preserves the lattice precisely when its rank and the gcd of its full-rank minors are unchanged, since these determine the rational span (for nested lattices) and the index in its saturation.
+\end{proof}
+
 \end{document}

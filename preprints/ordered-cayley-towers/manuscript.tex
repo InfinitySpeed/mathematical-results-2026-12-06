@@ -12,7 +12,7 @@
 \newcommand{\Z}{\mathbb Z}
 \title{Cycle lengths in ordered towers of Cayley graphs}
 \author{InfinitySpeed}
-\date{12 December 2026. Preprint, version 2.}
+\date{12 December 2026. Preprint, version 3.}
 \subjclass[2020]{05C38, 05C25, 20F16, 20F18, 06F15}
 \keywords{Cycle lifting, left-orderable groups, nilpotent groups, Erd\H{o}s--Gy\'arf\'as conjecture}
 \begin{document}
@@ -116,9 +116,7 @@ In classes \(1,2,3,4,5\), the bounds \(4,8,16,16,32\) are optimal.
 \end{theorem}
 
 \begin{proof}
-In the abelian case, two noninverse directions give a square.
-In a nonabelian group choose two noncommuting generator directions and restrict
-to the subgroup they generate when convenient. Torsion-free nilpotent groups
+If two noninverse directions commute, they give a square. Otherwise choose a noncommuting pair and work in its generated subgroup when needed; no generation hypothesis on \(S\) is needed. Torsion-free nilpotent groups
 admit bi-orders (Mal'cev; see~\cite{Ordering}). The center is isolated:
 if \(g^m\) is central for \(m>0\), then every conjugate of \(g\) has the
 same \(m\)-th power. In a bi-order, distinct elements have distinct positive
@@ -151,7 +149,7 @@ where such a word is not initially cyclically reduced.
 
 Put \(v=(ab)u(ab)^{-1}\). Then \(v\equiv u\pmod{\gamma_3}\), so \([u,v]\)
 is in \([\gamma_2,\gamma_3]\subseteq\gamma_5\).
-Its cyclically reduced representative has length sixteen:
+For context on short lower-central-series words see~\cite{ET}; only the following length-sixteen witness is used:
 \[
           \texttt{ABababABBAbabaBA},
 \]
@@ -167,11 +165,7 @@ units with constant term one in the integer noncommutative polynomial ring
 truncated above degree \(c\). It is torsion-free by inspecting the leading
 nonzero degree of a power. Its nilpotency class is exactly \(c\), by the
 degree filtration and the iterated bracket with leading monomial \(YX^{c-1}\)
-of coefficient \(\pm1\). The supplied exact half-path verifier uses these
-group coordinates, not a heuristic approximation. For classes \(2,3,4,5\),
-respectively, it excludes simple dyadic cycles of lengths
-\(\{4\}\), \(\{4,8\}\), \(\{4,8\}\), \(\{4,8,16\}\).
-The corresponding upper bounds proved above must therefore be attained.
+of coefficient \(\pm1\). The signed-area argument excludes a square already in class two. In classes \(3,4,5\), the \href{https://github.com/InfinitySpeed/mathematical-results/blob/main/preprints/ordered-cayley-towers/verify_sharpness.py}{exact half-path verifier} excludes lengths \(\{4,8\},\{4,8\},\{4,8,16\}\). The upper bounds therefore give equality.
 Class one is immediate.
 \end{proof}
 
@@ -203,7 +197,7 @@ The following local alternative complements the ordered tower theorem.
 \begin{theorem}\label{class2}
 Suppose two simple base cycles of the same length \(L\ge3\) meet only at a base
 vertex, and their voltages \(a,b\) satisfy
-\(c=[a,b]\in Z(\langle a,b\rangle)\).
+\(c=aba^{-1}b^{-1}\in Z(\langle a,b\rangle)\).
 Then the regular cover contains a simple cycle of length
 \[
                  L,\quad 2L,\quad 4L,\quad\text{or}\quad 8L .
@@ -218,11 +212,11 @@ directly, without requiring an order on the base.
 Otherwise work in the coordinates \(a^i b^j c^k\).
 If \(c\) has order two, the connector word \((aba^{-1}b^{-1})^2\) closes.
 Its four pairs \((i,j)\in\{0,1\}^2\) each occur twice with different central
-exponents modulo two. For \(c\) of larger or infinite order, use
+exponents modulo two. For \(\operatorname{ord}(c)>2\) (including infinite order), use the single word
 \[
-        aba^{-1}b^{-1}a^{-1}bab^{-1}.
+        \bigl(aba^{-1}b^{-1}\bigr)\,a^{-1}bab^{-1}.
 \]
-Before returning, its corner triples are
+Its successive corner triples, excluding the return, are
 \[
 (0,0,0),(1,0,0),(1,1,0),(0,1,1),
 (0,0,1),(-1,0,1),(-1,1,1),(0,1,0).
@@ -252,8 +246,8 @@ The torsion-free class-four group \(UT_5(\Z)\) is not metabelian. Neither all so
 \bibitem{Morris} D. W. Morris, \emph{Amenable groups that act on the line},
 Algebr. Geom. Topol. 6 (2006), 2509--2518. \url{https://doi.org/10.2140/agt.2006.6.2509}.
 \bibitem{Ordering} C. Bodart, L. Ciobanu, G. Metcalfe,
-\emph{Ordering groups and the Identity Problem}, J. Algebra.
-\href{https://www.sciencedirect.com/science/article/pii/S0021869325006350}{journal link}.
+\emph{Ordering groups and the Identity Problem},
+\href{https://www.sciencedirect.com/science/article/pii/S0021869325006350}{J. Algebra}.
 \bibitem{ET} A. Elkasapy and A. Thom, \emph{On the length of the shortest non-trivial
 element in the derived and the lower central series}, J. Group Theory 18 (2015),
 793--804. \href{https://arxiv.org/abs/1311.0138}{arXiv:1311.0138}.
