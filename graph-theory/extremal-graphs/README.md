@@ -5,4 +5,4 @@
 - [Degree-seven Hadwiger restrictions](hadwiger-degree-seven/)
 - [Weak saturation](weak-saturation/)
 - [Zarankiewicz numbers](zarankiewicz/)
-- [Conway’s 99-graph: global upper bound of 118 grids](conway-99/)
+- [Conway’s 99-graph: global upper bound of 117 grids](conway-99/)

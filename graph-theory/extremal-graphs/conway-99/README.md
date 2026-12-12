@@ -1,9 +1,11 @@
-# Conway’s 99-graph: at most 118 rook grids
+# Conway’s 99-graph: at most 117 rook grids
 12 December 2026 · Research dossier · Unrefereed
 
 ## Outcome
 
-**Global bound: 118.** [The proof and exact certificates](bound-118/README.md) exclude 119 grids by showing there is at most one fully saturated grid and adding constraints on the positions of nonstandard points. The existence problem remains open.
+**Global bound: 117.** [The mixed-grid obstruction and parametric certificate](bound-117/README.md) exclude the entire interval starting at 118, split only by parity. The existence problem remains open.
+
+**Earlier global bound: 118.** [The proof and exact certificates](bound-118/README.md) exclude 119 grids by showing there is at most one fully saturated grid and adding constraints on the positions of nonstandard points. The existence problem remains open.
 
 **Earlier global bound: 119.** [The proof and exact certificate](BOUND-119.md) rule out 120 grids in any hypothetical strongly regular `(99,14,1,2)` graph. This supersedes the older conditional 120-grid refinements below. Run `bash replay-119.sh` (217 cases, 545 exact rational leaf certificates). The existence problem remains open.
 
