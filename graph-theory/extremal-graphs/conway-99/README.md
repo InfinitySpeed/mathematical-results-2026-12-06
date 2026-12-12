@@ -1,11 +1,13 @@
-# Conway’s 99-graph: at most 119 rook grids
+# Conway’s 99-graph: at most 118 rook grids
 12 December 2026 · Research dossier · Unrefereed
 
 ## Outcome
 
-**Global bound: 119.** [The proof and exact certificate](BOUND-119.md) rule out 120 grids in any hypothetical strongly regular `(99,14,1,2)` graph. This supersedes the older conditional 120-grid refinements below. Run `bash replay-119.sh` (217 cases, 545 exact rational leaf certificates). The existence problem remains open.
+**Global bound: 118.** [The proof and exact certificates](bound-118/README.md) exclude 119 grids by showing there is at most one fully saturated grid and adding constraints on the positions of nonstandard points. The existence problem remains open.
 
-**Follow-up below the frontier:** [The transport and degree-count audit](frontier-110/README.md) reduces the maximum number of fully saturated grids from six to three and tightens the prism counts at 117, 118 and 119. It does not lower the global bound.
+**Earlier global bound: 119.** [The proof and exact certificate](BOUND-119.md) rule out 120 grids in any hypothetical strongly regular `(99,14,1,2)` graph. This supersedes the older conditional 120-grid refinements below. Run `bash replay-119.sh` (217 cases, 545 exact rational leaf certificates). The existence problem remains open.
+
+**Follow-up below the frontier:** [The transport and degree-count audit](frontier-110/README.md) reduces the maximum number of fully saturated grids from six to three and tightens the prism counts at 117, 118 and 119. That follow-up alone did not lower the global bound.
 
 **Equality in the unconditional bound:** The [210,474-hexagon equality analysis](EQUALITY-1188.md) shows that every vertex must lie on a triangle in six grids, and at least three vertices must lie on two such triangles, so there are at least 34 in total. The unconditional bound is not increased.
 
