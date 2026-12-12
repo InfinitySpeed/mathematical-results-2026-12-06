@@ -164,3 +164,16 @@ All replays checked after readback. Eight scoped mathematical assertions tested;
 - **#12:** [Sharp affine moment certificate for foams](batches/76-foam-affine-moment-certificate.md). Exact bounds on a shared affine orbit, a geometric decrease of its objective gap, and a sharp affine Hessian interval. Three scoped assertions, not a global Weaire–Phelan result.
 
 Eleven scoped tests in this pass. None of the 500-per-topic targets is completed here.
+
+### 14:45 UTC follow-through, 12 December (archived after completion)
+
+- **#15:** [Sharp reciprocal coefficient envelopes for Graeffe](batches/77-lehmer-reciprocal-envelopes.md). Two scoped assertions, including the conditional all-nonreal exterior branch. Exact depth-eight replay: 46,957 to 41,963 transforms on 15,625 degree-12 polynomials and the same 256 terminal unclassified survivors. Six additional conditional labels have independently confirmed real exterior roots; no unrestricted bound.
+- **#3:** [Weighted certificates with at most two binate coordinates](batches/78-boolean-two-binate.md). Arbitrary arity and nonnegative real weights; two assertions (certificate theorem and counterexample to the star-only shortcut). No claim for unrestricted Boolean functions or shared-input circuits.
+
+Four scoped assertions in this occurrence, not counted again in the later pass.
+
+### 15:45 UTC follow-through, 12 December
+
+- **#15:** [Fixed-trace second-moment envelope](batches/79-lehmer-fixed-trace.md). One new scoped theorem, with attainment at a specified class of real-coefficient integral-trace extremizers. On the same degree-12 bank, 41,963 to 31,402 transforms against the previous sharper elementary baseline; unchanged 256 terminal unclassified survivors. Exact corpus, grid, and equality checks are controls, not hypotheses. No stronger unrestricted Mahler bound or 500-per-topic completion.
+
+All six proof and replay files from these two occurrences read back byte-for-byte, and all three replays were executed from the returned bytes.
