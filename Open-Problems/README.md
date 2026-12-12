@@ -46,3 +46,5 @@ Status labels distinguish **verified proof**, **certified finite result**, **con
 | 2026-12-12 18:30 | [Sixth Schur number: repair distances from 538](2026-12-12/1830-utc-sixth-schur/) | 4 | 48 tested, 2 untested | Exact local repair lower bounds 48 and 50; no global advance |
 
 - **2026-12-12 19:00 UTC — [Ramsey R(5,5), cyclic multiplicity](2026-12-12/1900-utc-ramsey-55-cyclic-multiplicity/).** Four stages, 11 scoped tests. Catalogue of the first three defect levels up to affine maps and colour exchange; unique Exoo optimum and gap to 172. No unrestricted bound change.
+
+- **2026-12-12 19:30 UTC — [Quantitative edge Folkman residue subfamily](2026-12-12/1930-utc-edge-folkman-residue-colourings/).** Four stages, 12 scoped tests. Exact census of 546 sectors; ten ordinary colourings rescue direction failures, eight triangular K4-free cases remain. No unrestricted bound change.
