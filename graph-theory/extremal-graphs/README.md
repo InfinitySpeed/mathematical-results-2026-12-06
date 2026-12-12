@@ -5,3 +5,4 @@
 - [Degree-seven Hadwiger restrictions](hadwiger-degree-seven/)
 - [Weak saturation](weak-saturation/)
 - [Zarankiewicz numbers](zarankiewicz/)
+- [Conway’s 99-graph: conditional bound at 120 grids](conway-99/)
